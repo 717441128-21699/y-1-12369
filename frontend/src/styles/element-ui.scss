@@ -1,0 +1,64 @@
+.el-header {
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  padding: 0;
+}
+
+.el-aside {
+  background-color: #304156;
+  transition: width 0.3s;
+  overflow: hidden;
+}
+
+.el-menu {
+  border-right: none;
+}
+
+.el-sub-menu__title,
+.el-menu-item {
+  color: #bfcbd9 !important;
+}
+
+.el-menu-item:hover,
+.el-sub-menu__title:hover {
+  background-color: #263445 !important;
+}
+
+.el-menu-item.is-active {
+  background-color: #409eff !important;
+  color: #fff !important;
+}
+
+.el-card {
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.08);
+}
+
+.el-table {
+  border-radius: 8px;
+}
+
+.el-table th.el-table__cell {
+  background-color: #fafafa;
+  color: #303133;
+  font-weight: 600;
+}
+
+.el-button--primary {
+  background-color: #409eff;
+  border-color: #409eff;
+}
+
+.el-pagination {
+  padding: 20px 0;
+  justify-content: flex-end;
+}
+
+.el-dialog {
+  border-radius: 8px;
+}
+
+.el-form-item__label {
+  font-weight: 500;
+}
